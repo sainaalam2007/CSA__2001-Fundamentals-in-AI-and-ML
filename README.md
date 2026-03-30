@@ -40,4 +40,5 @@ Mobile app integration
 Real-time crowd data using sensors
 Map visualization with live tracking
 Voice command input
+## Conclusion
 This project is a prototype demonstrating the integration of navigation algorithms, machine learning, and voice assistance for indoor environments.
